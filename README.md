@@ -1,7 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=wave&height=300&color=gradient&text=Welcome%20&animation=blinking">
 
-# 💫 Hi 👋, I'm Prasanna
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=+%F0%9F%92%AB+Hi+%F0%9F%91%8B%2C+I'm+Prasanna" alt="Typing SVG" /></a>
 
 
 - 🔭 **I’m currently working on:**My college project 
