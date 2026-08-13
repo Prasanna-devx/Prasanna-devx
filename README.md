@@ -1,4 +1,4 @@
-<img src="https://capsulerender.vercel.app/apitype=wave&height=300&color=gradient&text=Welcome%20&reversal=false&animation=blinking">
+<img src="https://capsule-render.vercel.app/api?type=wave&height=300&color=gradient&text=Welcome%20&animation=blinking">
 
 # 💫 Hi 👋, I'm Prasanna
 
