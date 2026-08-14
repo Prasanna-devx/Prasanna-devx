@@ -44,6 +44,23 @@
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated line">
 </p>
+
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PrasannaDevX&bg_color=0D1117&color=FF3131&line=FF0000&point=FFFFFF&area=true&area_color=8B0000&hide_border=true" width="100%" alt="PrasannaDevX GitHub Contribution Graph">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=PrasannaDevX&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 <p align="center">
