@@ -47,23 +47,23 @@
 # 📊 GitHub Stats:
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=PrasannaDevX&show_icons=true&bg_color=0D1117&title_color=FF3131&text_color=FFFFFF&icon_color=FF3131&hide_border=true&include_all_commits=true&count_private=false" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=PrasannaDevX&show_icons=true&bg_color=0D1117&title_color=FF3131&text_color=FFFFFF&icon_color=FF3131&hide_border=true&include_all_commits=true&count_private=false" height="180"/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=PrasannaDevX&layout=compact&bg_color=0D1117&title_color=FF3131&text_color=FFFFFF&hide_border=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrasannaDevX&layout=compact&bg_color=0D1117&title_color=FF3131&text_color=FFFFFF&hide_border=true" height="180"/>
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=PrasannaDevX&background=0D1117&ring=FF3131&fire=FF3131&currStreakLabel=FF3131&sideLabels=FFFFFF&dates=AAAAAA&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=PrasannaDevX&background=0D1117&ring=FF3131&fire=FF3131&currStreakLabel=FF3131&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&hide_border=true" width="70%"/>
 
-</div><p align="center">
+</div>
+
+<p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated line">
 </p>
-
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=PrasannaDevX&bg_color=0D1117&color=FF3131&line=FF0000&point=FFFFFF&area=true&area_color=8B0000&hide_border=true" width="100%" alt="PrasannaDevX GitHub Contribution Graph">
 </p>
-
 
 
 
@@ -90,3 +90,4 @@
 [![](https://komarev.com/ghpvc/?username=PrasannaDevX&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="https://capsule-render.vercel.app/api?type=wave&height=300&color=gradient&section=footer&reversal=false&fontAlign=44">
