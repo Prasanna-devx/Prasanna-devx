@@ -45,10 +45,17 @@
 </p>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PrasannaDevX&theme=default&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PrasannaDevx&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PrasannaDevX&theme=default&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-<p align="center">
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=PrasannaDevX&show_icons=true&bg_color=0D1117&title_color=FF3131&text_color=FFFFFF&icon_color=FF3131&hide_border=true&include_all_commits=true&count_private=false" height="180"/>
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=PrasannaDevX&layout=compact&bg_color=0D1117&title_color=FF3131&text_color=FFFFFF&hide_border=true" height="180"/>
+
+<br>
+
+<img src="https://streak-stats.demolab.com/?user=PrasannaDevX&background=0D1117&ring=FF3131&fire=FF3131&currStreakLabel=FF3131&sideLabels=FFFFFF&dates=AAAAAA&hide_border=true" width="70%"/>
+
+</div><p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated line">
 </p>
 
