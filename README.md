@@ -41,8 +41,9 @@
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
 </p>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated line">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=8&section=header&color=0:00FFFF,50:7C3AED,100:FF00FF&animation=twinkling" width="100%" alt="Neon animated line">
 </p>
+
 
 # 📊 GitHub Stats:
 <div align="center">
@@ -58,21 +59,13 @@
 </div>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated line">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=8&section=header&color=0:00FFFF,50:7C3AED,100:FF00FF&animation=twinkling" width="100%" alt="Neon animated line">
 </p>
+
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=PrasannaDevX&bg_color=0D1117&color=FF3131&line=FF0000&point=FFFFFF&area=true&area_color=8B0000&hide_border=true" width="100%" alt="PrasannaDevX GitHub Contribution Graph">
 </p>
-
-
-
-
-
-
-
-
-
 
 
 ## 🏆 GitHub Trophies
