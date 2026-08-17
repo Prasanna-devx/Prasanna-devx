@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ATM Machine</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #07111f, #102a43);
+            color: white;
+        }
+
+        .atm {
+            width: 380px;
+            max-width: 92%;
+            background: #111827;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .logo h1 {
+            color: #00e5ff;
+            font-size: 30px;
+            letter-spacing: 3px;
+        }
+
+        .logo p {
+            color: #94a3b8;
+            margin-top: 5px;
+        }
+
+        .screen {
+            background: #020617;
+            border: 2px solid #1e40af;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            min-height: 100px;
+            text-align: center;
+        }
+
+        .screen h2 {
+            color: #00e5ff;
+            margin-bottom: 10px;
+        }
+
+        .screen p {
+            color: #cbd5e1;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 8px;
+            background: #1e293b;
+            color: white;
+            outline: none;
+            font-size: 16px;
+        }
+
+        input:focus {
+            border: 2px solid #00e5ff;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #00bcd4;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #0097a7;
+            transform: scale(1.02);
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .menu button {
+            margin-top: 0;
+        }
+
+        .danger {
+            background: #dc2626;
+        }
+
+        .danger:hover {
+            background: #b91c1c;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .balance {
+            font-size: 28px;
+            color: #22c55e;
+            font-weight: bold;
+        }
+
+        .message {
+            margin-top: 15px;
+            text-align: center;
+            color: #facc15;
+            min-height: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #64748b;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="atm">
+
+    <!-- ATM HEADER -->
+    <div class="logo">
+        <h1>ATM</h1>
+        <p>Secure Banking System</p>
+    </div>
+
+
+    <!-- LOGIN SCREEN -->
+    <div id="loginScreen">
+
+        <div class="screen">
+            <h2>Welcome</h2>
+            <p>Please login to continue</p>
+        </div>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter Username"
+        >
+
+        <input
+            type="password"
+            id="pin"
+            placeholder="Enter PIN"
+            maxlength="4"
+        >
+
+        <button onclick="login()">LOGIN</button>
+
+        <div class="message" id="loginMessage"></div>
+
+    </div>
+
+
+    <!-- ATM MENU -->
+    <div id="atmScreen" class="hidden">
+
+        <div class="screen">
+            <h2>Hello, Prasanna 👋</h2>
+            <p>Select an option</p>
+        </div>
+
+        <div class="menu">
+
+            <button onclick="checkBalance()">
+                💰 Balance
+            </button>
+
+            <button onclick="showDeposit()">
+                ➕ Deposit
+            </button>
+
+            <button onclick="showWithdraw()">
+                💸 Withdraw
+            </button>
+
+            <button class="danger" onclick="logout()">
+                🚪 Exit
+            </button>
+
+        </div>
+
+        <div class="message" id="message"></div>
+
+    </div>
+
+
+    <!-- TRANSACTION SCREEN -->
+    <div id="transactionScreen" class="hidden">
+
+        <div class="screen">
+            <h2 id="transactionTitle">Transaction</h2>
+
+            <p id="transactionDescription">
+                Enter amount
+            </p>
+        </div>
+
+        <input
+            type="number"
+            id="amount"
+            placeholder="Enter amount"
+            min="1"
+        >
+
+        <button onclick="processTransaction()">
+            Confirm
+        </button>
+
+        <button onclick="backToMenu()">
+            ← Back
+        </button>
+
+        <div class="message" id="transactionMessage"></div>
+
+    </div>
+
+
+    <div class="footer">
+        ATM Management System
+    </div>
+
+</div>
+
+
+<script>
+
+    // Account details
+    const correctUsername = "prasanna";
+    const correctPin = "1234";
+
+    // Initial balance
+    let balance = 100000;
+
+    // Current transaction
+    let transactionType = "";
+
+
+    // LOGIN
+    function login() {
+
+        const username =
+            document.getElementById("username").value.trim();
+
+        const pin =
+            document.getElementById("pin").value.trim();
+
+        const message =
+            document.getElementById("loginMessage");
+
+
+        if (username === correctUsername && pin === correctPin) {
+
+            document.getElementById("loginScreen")
+                .classList.add("hidden");
+
+            document.getElementById("atmScreen")
+                .classList.remove("hidden");
+
+            message.innerText = "";
+
+        } else {
+
+            message.innerText =
+                "❌ Invalid username or PIN.";
+
+        }
+    }
+
+
+    // CHECK BALANCE
+    function checkBalance() {
+
+        const message =
+            document.getElementById("message");
+
+        message.innerHTML =
+            `Your balance is <span class="balance">
+            ₹${balance.toLocaleString('en-IN')}
+            </span>`;
+    }
+
+
+    // SHOW DEPOSIT SCREEN
+    function showDeposit() {
+
+        transactionType = "deposit";
+
+        document.getElementById("atmScreen")
+            .classList.add("hidden");
+
+        document.getElementById("transactionScreen")
+            .classList.remove("hidden");
+
+        document.getElementById("transactionTitle")
+            .innerText = "Deposit Money";
+
+        document.getElementById("transactionDescription")
+            .innerText = "Enter the amount you want to deposit.";
+
+        document.getElementById("transactionMessage")
+            .innerText = "";
+
+        document.getElementById("amount").value = "";
+    }
+
+
+    // SHOW WITHDRAW SCREEN
+    function showWithdraw() {
+
+        transactionType = "withdraw";
+
+        document.getElementById("atmScreen")
+            .classList.add("hidden");
+
+        document.getElementById("transactionScreen")
+            .classList.remove("hidden");
+
+        document.getElementById("transactionTitle")
+            .innerText = "Withdraw Money";
+
+        document.getElementById("transactionDescription")
+            .innerText = "Enter the amount you want to withdraw.";
+
+        document.getElementById("transactionMessage")
+            .innerText = "";
+
+        document.getElementById("amount").value = "";
+    }
+
+
+    // PROCESS TRANSACTION
+    function processTransaction() {
+
+        const amount =
+            Number(document.getElementById("amount").value);
+
+        const message =
+            document.getElementById("transactionMessage");
+
+
+        // Invalid amount
+        if (amount <= 0 || isNaN(amount)) {
+
+            message.innerText =
+                "❌ Please enter a valid amount.";
+
+            return;
+        }
+
+
+        // DEPOSIT
+        if (transactionType === "deposit") {
+
+            balance += amount;
+
+            message.innerText =
+                `✅ ₹${amount.toLocaleString('en-IN')}
+                deposited successfully.`;
+
+            setTimeout(backToMenu, 1200);
+        }
+
+
+        // WITHDRAW
+        else if (transactionType === "withdraw") {
+
+            if (amount > balance) {
+
+                message.innerText =
+                    "❌ Insufficient balance.";
+
+                return;
+            }
+
+
+            balance -= amount;
+
+            message.innerText =
+                `✅ ₹${amount.toLocaleString('en-IN')}
+                withdrawn successfully.`;
+
+            setTimeout(backToMenu, 1200);
+        }
+    }
+
+
+    // BACK TO MENU
+    function backToMenu() {
+
+        document.getElementById("transactionScreen")
+            .classList.add("hidden");
+
+        document.getElementById("atmScreen")
+            .classList.remove("hidden");
+
+        document.getElementById("message")
+            .innerText = "";
+    }
+
+
+    // LOGOUT
+    function logout() {
+
+        balance = balance;
+
+        document.getElementById("atmScreen")
+            .classList.add("hidden");
+
+        document.getElementById("transactionScreen")
+            .classList.add("hidden");
+
+        document.getElementById("loginScreen")
+            .classList.remove("hidden");
+
+        document.getElementById("username").value = "";
+        document.getElementById("pin").value = "";
+
+        document.getElementById("loginMessage")
+            .innerText = "Thank you for using the ATM. 👋";
+    }
+
+</script>
+
+</body>
+</html>
